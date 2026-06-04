@@ -29,7 +29,7 @@ def start_quiz():
 
     final_score = calculate_score(score, len(questions))
 
-    print("\n===================================")
+    print("\n===================================") #show results
     print("            RESULT                 ")
     print("===================================")
     print(f"Total Questions: {len(questions)}")
